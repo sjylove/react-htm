@@ -1,0 +1,59 @@
+* {
+	margin:0;
+	padding: 0;
+}
+body {
+	font-size: 14px;
+}
+.login-button {
+	cursor: pointer;
+	display: flex;
+	justify-content: flex-end;
+	margin:20px 40px 0 0;
+	align-items: center;
+}
+.logo {
+	display: flex;
+	justify-content: center;
+}
+/* .logo img {
+	width: 80px;
+} */
+.menu-area {
+	position: relative;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+.menu-list {
+	display: flex;
+	list-style-type: none;
+}
+.menu-list li {
+	padding: 10px
+}
+.search {
+	position: absolute;
+	right:40px;
+	display: flex;
+}
+.search input {
+	border:none;
+	border-bottom: 1px solid #000;
+}
+.card-area:hover img {
+	transform: scale(1.1);
+	transition: all 0.2s;
+}
+.card-area .item-img {
+	overflow: hidden;
+}
+.card-area .item-img img {
+	width: 100%;
+}
+.product-img  img {
+	width: 100%;
+}
+.product-data div {
+	margin-bottom: 15px;
+}
